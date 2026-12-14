@@ -1,0 +1,26 @@
+
+# Python virtual environment
+venv/
+__pycache__/
+*.pyc
+
+# Node modules
+node_modules/
+
+# Database files
+*.db
+
+# Environment variables
+.env
+
+# IDE files
+.vscode/
+
+
+node_modules/
+./node_modules/
+venv/
+
+venv
+
+node_modules
